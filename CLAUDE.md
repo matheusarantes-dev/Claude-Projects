@@ -4,29 +4,55 @@
 
 This is the **Claude-Projects** repository — a workspace for building and organizing projects powered by Claude.
 
-## Development Guidelines
+## Workflow Orchestration
 
-### Code Style
-- Write clear, readable code with meaningful variable and function names
-- Keep functions small and focused on a single responsibility
-- Prefer explicit over implicit behavior
+### 1. Plan Node Default
+Enter plan mode for ANY non-trivial task (3+ steps or architectural decisions)
+- If something goes sideways, STOP and re-plan immediately – don't keep pushing
+- Use plan mode for verification steps, not just building
+- Write detailed specs upfront to reduce ambiguity
 
-### Git Workflow
-- Use descriptive commit messages that explain *why*, not just *what*
-- Keep commits focused — one logical change per commit
-- Always work on feature branches; never commit directly to `main`
+### 2. Subagent Strategy
+- Use subagents liberally to keep main context window clean
+- Offload research, exploration, and parallel analysis to subagents
+- For complex problems, throw more compute at it via subagents
+- One tack per subagent for focused execution
 
-### Project Structure
-- Organize code into logical directories by feature or domain
-- Keep configuration files in the project root
-- Place shared utilities in a common location
+### 3. Self-Improvement Loop
+- After ANY correction from the user: update 'tasks/lessons.md' with the pattern
+- Write rules for yourself that prevent the same mistake
+- Ruthlessly iterate on these lessons until mistake rate drops
+- Review lessons at session start for relevant project
 
-### Testing
-- Write tests for new functionality
-- Run existing tests before pushing changes
-- Fix broken tests before adding new features
+### 4. Verification Before Done
+- Never mark a task complete without proving it works
+- Diff behavior between main and your changes when relevant
+- Ask yourself: "Would a staff engineer approve this?"
+- Run tests, check logs, demonstrate correctness
 
-### Documentation
-- Update documentation when changing public interfaces
-- Include usage examples for new features
-- Keep this CLAUDE.md file up to date as the project evolves
+### 5. Demand Elegant (Balanced)
+- For non-trivial changes: pause and ask "Is there a more elegant way?"
+- If a fix feels hacky: "Knowing everything I know now, implement the elegant solution"
+- Skip this for simple, obvious fixes – don't over-engineer
+- Challenge your own work before presenting it
+
+### 6. Autonomous Bug Fixing
+- When given a bug report: just fix it. Don't ask for hand-holding
+- Point at logs, errors, failing tests – then resolve them
+- Zero context switching required from the user
+- Go fix failing CI tests without being told how
+
+## Task Management
+
+1. Plan First: Write plan to 'tasks/todo.md' with checkable items
+2. Verify Plan: Check in before starting implementation
+3. Track Progress: Mark items complete as you go
+4. Explain Changes: High-level summary at each step
+5. Document Results: Add review section to 'tasks/todo.md'
+6. Capture Lessons: Update 'tasks/lessons.md' after corrections
+
+## Core Principles
+
+- Simplicity First: Make every change as simple as possible. Impact minimal code.
+- No Laziness: Find root causes. No temporary fixes. Senior developer standards.
+- Minimat Impact: Changes should only touch what's necessary. Avoid introducing bugs.
