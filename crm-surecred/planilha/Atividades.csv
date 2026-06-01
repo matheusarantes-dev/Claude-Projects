@@ -1,0 +1,5 @@
+ID_Atividade,ID_Cliente,ID_Oportunidade,Tipo,Descricao,Data_Hora,Concluida,Responsavel
+ATV-0001,CLI-0001,OPT-0001,Ligação,Apresentar condições do consignado,2026-05-04 10:00:00,Sim,Ana Souza
+ATV-0002,CLI-0001,OPT-0001,WhatsApp,Cobrar envio de documentos,2026-06-02 09:00:00,Não,Ana Souza
+ATV-0003,CLI-0002,OPT-0002,Reunião,Reunião para negociar taxa,2026-06-05 14:30:00,Não,Carlos Lima
+ATV-0004,CLI-0003,OPT-0003,Tarefa,Coletar assinatura do contrato,2026-05-27 16:00:00,Sim,Ana Souza

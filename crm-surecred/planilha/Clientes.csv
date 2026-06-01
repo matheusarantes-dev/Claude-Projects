@@ -1,0 +1,4 @@
+ID_Cliente,Nome,Telefone,Email,CPF_CNPJ,Empresa,Origem,Responsavel,Status,Data_Cadastro,Observacoes
+CLI-0001,Maria Oliveira,(11) 98765-4321,maria.oliveira@email.com,123.456.789-00,Autônoma,Indicação,Ana Souza,Ativo,2026-05-02,Cliente interessada em consignado
+CLI-0002,João Pereira,(21) 99876-5432,joao.pereira@email.com,987.654.321-00,Pereira Transportes ME,Instagram,Carlos Lima,Ativo,2026-05-10,Buscando crédito para capital de giro
+CLI-0003,Fernanda Costa,(31) 97654-3210,fernanda.costa@email.com,456.789.123-00,Servidora Pública,Google,Ana Souza,Ativo,2026-05-18,Margem consignável disponível

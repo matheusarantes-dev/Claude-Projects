@@ -1,0 +1,4 @@
+ID_Proposta,ID_Oportunidade,ID_Cliente,Banco_Instituicao,Valor_Solicitado,Valor_Aprovado,Taxa_Juros_Mensal,Parcelas,Valor_Parcela,Status_Proposta,Comissao,Data_Proposta
+PRP-0001,OPT-0001,CLI-0001,Banco Pan,15000,0,1.80,84,0,Em análise,0,2026-05-20
+PRP-0002,OPT-0002,CLI-0002,BV Financeira,80000,60000,2.20,48,1850.50,Aprovada,2400,2026-05-25
+PRP-0003,OPT-0003,CLI-0003,Banco Daycoval,25000,25000,1.65,96,420.30,Pago,1000,2026-05-26

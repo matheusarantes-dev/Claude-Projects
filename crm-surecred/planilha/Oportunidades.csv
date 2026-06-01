@@ -1,0 +1,4 @@
+ID_Oportunidade,ID_Cliente,Titulo,Produto,Estagio,Valor_Credito,Probabilidade,Responsavel,Data_Abertura,Data_Prevista_Fechamento,Motivo_Perda,Observacoes
+OPT-0001,CLI-0001,Consignado INSS - Maria,Consignado,Proposta,15000,60,Ana Souza,2026-05-03,2026-06-15,,Aguardando documentação
+OPT-0002,CLI-0002,Capital de giro - Pereira Transportes,Empréstimo Empresarial,Negociação,80000,40,Carlos Lima,2026-05-11,2026-06-30,,Comparando taxa com concorrente
+OPT-0003,CLI-0003,Consignado Servidor - Fernanda,Consignado,Fechado-Ganho,25000,100,Ana Souza,2026-05-19,2026-05-28,,Contrato assinado
