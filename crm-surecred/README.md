@@ -9,7 +9,8 @@ enviadas a bancos.
 
 | Arquivo | Para que serve |
 |---------|----------------|
-| `GUIA-APPSHEET.md` | Passo a passo para montar o app (30–45 min, sem código) |
+| `ROTEIRO-CLIQUE-A-CLIQUE.md` | **Comece por aqui.** Cada clique explicado, modo fácil (~15 min) |
+| `GUIA-APPSHEET.md` | Versão mais técnica/completa do passo a passo (views, slices, automações) |
 | `MODELO-DE-DADOS.md` | Todas as tabelas, colunas, tipos e relações |
 | `planilha/*.csv` | Templates prontos para importar no Google Sheets |
 
